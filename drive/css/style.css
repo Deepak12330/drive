@@ -37,3 +37,10 @@
 	position: relative;
 
 }
+
+#otp_box
+{
+	position: absolute;
+	right:0;
+	
+}

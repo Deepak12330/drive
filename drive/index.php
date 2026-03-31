@@ -56,13 +56,17 @@
 
     <label for="exampleInputEmail1" class="form-label mt-2">Email address</label>
     <input type="email" class="form-control" id="email" aria-describedby="emailHelp">
+
+    <div class="mt-2" id="otp_box">
+    	<input type="number" id="otp" style="width:100px;" placeholder="OTP" >
+    </div>
     <div id="loading" class="d-none"><i class="fa fa-spinner fa-spin" aria-hidden="true"></i></div>
 
-    <div id="emailHelp" class="form-text">We'll never share your email with anyone else. </div>
+    <div id="send_otp" class="btn btn-primary mt-2 d-none">Enter Otp </div>
   </div>
   <div class="mb-2">
-    <label for="exampleInputPassword1" class="form-label">Password</label>
-    <input type="password" class="form-control" id="exampleInputPassword1">
+    <label for="password" class="form-label">Password</label>
+    <input type="password" class="form-control" id="password">
     	<button class="btn btn-danger mt-2">Generate</button>
 
   </div>
